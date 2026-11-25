@@ -1,110 +1,105 @@
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>FOC - Apollonius</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOC Talks — Tony Cheal</title>
     <style>
-        .fit-to-screen {
-            max-width: 100vw;
-            max-height: 90vh;
-            object-fit: contain;
+        :root {
+            --bg: #f5efe1;
+            --ink: #2a2a2a;
+            --accent: #b85c2f;
+            --rule: #d9cfb8;
+            --muted: #6b5f4a;
         }
-        .original-size {
-            /* no constraints — natural image size */
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: Georgia, "Times New Roman", serif;
+            min-height: 100%;
         }
-        iframe.fit-to-screen {
-            width: 100%;
-            height: 90vh;
+        .wrap {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 8vh 6vw;
         }
-        iframe.original-size {
-            width: 100%;
+        h1 {
+            margin: 0 0 0.3em 0;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: normal;
+            letter-spacing: -0.02em;
         }
-        /*
-         * Touch devices (phones, tablets) — make tap targets finger-sized.
-         * `pointer: coarse` is the modern way to ask "is the primary input
-         * a fingertip?", and it works regardless of layout viewport width.
-         * We keep the desktop-style 980px layout so slide content still
-         * scales down to fit — only the buttons are scaled up.
-         *
-         * Sizes are deliberately large in CSS px: iOS shrinks the 980px
-         * layout to fit the ~393px physical screen (~2.5x), so a 60px
-         * font-size in CSS ends up at ~24px on the glass.
-         */
-        @media (pointer: coarse) {
-            button {
-                font-size: 40px;
-                padding: 20px 28px;
-                margin: 4px;
-            }
+        .tagline {
+            margin: 0 0 3em 0;
+            color: var(--muted);
+            font-style: italic;
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+        }
+        ul.talks {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        ul.talks li {
+            border-top: 1px solid var(--rule);
+            padding: 1.2em 0;
+        }
+        ul.talks li:last-child {
+            border-bottom: 1px solid var(--rule);
+        }
+        ul.talks a.title {
+            font-size: clamp(1.2rem, 2.4vw, 1.8rem);
+            color: var(--accent);
+            text-decoration: none;
+        }
+        ul.talks a.title:hover {
+            text-decoration: underline;
+        }
+        ul.talks .meta {
+            display: block;
+            margin-top: 0.3em;
+            font-size: 0.95rem;
+            color: var(--muted);
+        }
+        ul.talks .blurb {
+            margin: 0.5em 0 0 0;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+        footer {
+            margin-top: 4em;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+        footer a {
+            color: var(--muted);
         }
     </style>
 </head>
 <body>
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="slides.js"></script>
-<div id="app">
-    <div style="display:flex;justify-content: space-between;;position:sticky;top:0;background-color:white;">
-        <div>
-            <button @click="fitToScreen = !fitToScreen">{{ fitToScreen ? 'Original size' : 'Fit to screen' }}</button>
-            <button @click="previousImage" :disabled="currentImage === 0">Previous</button>
-            <button @click="nextImage" :disabled="currentImage === images.length - 1">Next</button>
-            {{ currentImage + 1 }} of {{ images.length}}
-        </div>
-        <div>
-            <button @click="firstImage">|&lt;</button>
-            <button @click="lastImage">&gt;|</button>
-        </div>
-    </div>
-    <div style="width:100%;overflow:scroll">
-        <div v-if="images[currentImage].substring(0,1)!=='@'">
-            <img :alt="images[currentImage].split('/').pop().split('.')[0]" :class="fitToScreen ? 'fit-to-screen' : 'original-size'" :src="images[currentImage]"><br/>
-        </div>
-        <div v-else>
-            <iframe :class="fitToScreen ? 'fit-to-screen' : 'original-size'" :src="images[currentImage].substring(1)" height="90%">Page not found</iframe>
-        </div>
-    </div>
-</div>
-<script>
-    const {createApp, ref} = Vue;
+<div class="wrap">
+    <h1>FOC Talks</h1>
+    <p class="tagline">Tony Cheal &middot; Future of Coding, London</p>
 
-    createApp({
-        setup() {
-            const images = window.SLIDES;
-            const fitToScreen = ref(true);
-            const search = Number(location.search.substring(1));
-            function setSearch() {
-                if (currentImage.value) {
-                    location.search = currentImage.value + 1;
-                } else {
-                    location.search = '';
-                }
-            }
-            const currentImage = ref(search ? search -1 : search);
-            function firstImage() {
-                currentImage.value = 0;
-                setSearch();
-            }
-            function previousImage() {
-                currentImage.value -= 1;
-                setSearch();
-            }
-            function nextImage() {
-                currentImage.value += 1;
-                setSearch();
-            }
-            function lastImage() {
-                currentImage.value = images.length - 1;
-                setSearch();
-            }
-            return {
-                images,
-                currentImage,
-                fitToScreen,
-                firstImage,
-                previousImage,
-                nextImage,
-                lastImage,
-            }
-        }
-    }).mount("#app");
-</script>
+    <ul class="talks">
+        <li>
+            <a class="title" href="apollonius/">Apollonius &mdash; it's not in a museum</a>
+            <span class="meta">May 2026 &middot; 7 minutes</span>
+            <p class="blurb">
+                A 1994 CAD tool, revived. Why hundreds of buttons was the wrong answer,
+                and what Apollonius of Perga figured out in ~200BC.
+            </p>
+        </li>
+        <!-- Add new talks above this line as they go live. -->
+    </ul>
+
+    <footer>
+        <a href="https://tonycheal.com">tonycheal.com</a>
+        &middot;
+        <a href="https://github.com/tonycheal/FOC">source</a>
+    </footer>
+</div>
 </body>
 </html>
