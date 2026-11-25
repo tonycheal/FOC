@@ -78,13 +78,15 @@ Archimedes."*
 
 ## TODO list (assets to grab)
 
-- [ ] `TODO-drawing-board-tools.png` — ChatGPT-drawn tools-you-actually-use slide
-- [ ] `TODO-archi-medes-live-original.png` — original Apollonius in archi.medes.live
-- [ ] `TODO-tldraw-ish.png` — tldraw comparison / wink
-- [ ] `TODO-french-curve.jpg` — photo of a real French curve
-- [ ] `TODO-bendy-arcs.png` — screenshot of the new bendy-arc feature
-- [ ] `TODO-claude-piston-chat.png` — Claude conversation building the 3D piston
-- [ ] `TODO-cad-falls-apart-tweet.png` — the tweet (find URL, grab, attribute)
+Each unfinished slot is wired to `@../common/TODO.html?<label>` so it
+shows a ♠ and the label when you flip through. When an asset is ready,
+drop it in `apollonius-2/slides/` and replace the TODO line in
+`slides.js` with the real path.
 
-Once a TODO is filled, drop the file into `apollonius-2/slides/` under the
-same name (minus the `TODO-` prefix if you want, then update `slides.js`).
+- [ ] Drawing-board tools — ChatGPT-drawn tools-you-actually-use slide
+- [ ] Original Apollonius in archi.medes.live — emulator screenshot
+- [ ] A bit tldraw-y — comparison / wink
+- [ ] French curve — photo of the real drafting tool
+- [ ] Bendy arcs — screenshot of the new feature
+- [ ] Claude-not-code piston conversation — screenshot of the chat
+- [ ] CAD-falls-apart tweet — find URL, grab, attribute

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO</title>
+    <style>
+        :root {
+            --bg: #f5efe1;
+            --ink: #2a2a2a;
+            --accent: #b85c2f;
+            --muted: #6b5f4a;
+            --rule: #d9cfb8;
+        }
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: Georgia, "Times New Roman", serif;
+            height: 100%;
+        }
+        .slide {
+            min-height: 100vh;
+            box-sizing: border-box;
+            padding: 6vh 6vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            gap: 2vh;
+        }
+        .spade {
+            font-size: clamp(12rem, 32vw, 28rem);
+            line-height: 1;
+            color: var(--ink);
+            /* The Unicode ♠ glyph. */
+        }
+        .tag {
+            font-size: clamp(0.9rem, 1.3vw, 1.2rem);
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            color: var(--accent);
+        }
+        .label {
+            font-size: clamp(1.6rem, 4vw, 3rem);
+            font-style: italic;
+            color: var(--ink);
+            max-width: 80vw;
+        }
+        .hint {
+            margin-top: 2vh;
+            font-size: clamp(0.85rem, 1.1vw, 1rem);
+            color: var(--muted);
+            border-top: 1px solid var(--rule);
+            padding-top: 1.5vh;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+<div class="slide">
+    <div class="spade">&spades;</div>
+    <div class="tag">To do</div>
+    <div class="label" id="label">(placeholder)</div>
+    <div class="hint">Drop a real asset in and point this slide at it.</div>
+</div>
+<script>
+    const raw = decodeURIComponent(location.search.replace(/^\?/, ''));
+    if (raw) {
+        document.getElementById('label').textContent = raw.replace(/\+/g, ' ');
+        document.title = 'TODO — ' + raw.replace(/\+/g, ' ');
+    }
+</script>
+</body>
+</html>
