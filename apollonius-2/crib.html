@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo crib — FOC Dec 2026</title>
+    <style>
+        :root {
+            --bg: #f5efe1;
+            --ink: #2a2a2a;
+            --accent: #b85c2f;
+            --muted: #6b5f4a;
+            --rule: #d9cfb8;
+        }
+        html, body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: Georgia, "Times New Roman", serif;
+        }
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 5vh 16px;
+        }
+        h1 {
+            font-weight: normal;
+            font-size: 1.8rem;
+            margin: 0 0 0.2em 0;
+        }
+        .sub {
+            color: var(--muted);
+            font-style: italic;
+            margin: 0 0 1.5em 0;
+        }
+        h2 {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent);
+            font-weight: normal;
+            border-top: 1px solid var(--rule);
+            padding-top: 0.8em;
+            margin: 1.4em 0 0.5em 0;
+        }
+        .slide {
+            float: right;
+            color: var(--muted);
+            font-size: 0.85rem;
+            letter-spacing: 0;
+            text-transform: none;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        li {
+            padding: 0.25em 0 0.25em 1.6em;
+            position: relative;
+            line-height: 1.4;
+            font-size: 1.05rem;
+        }
+        li::before {
+            content: "☐";
+            position: absolute;
+            left: 0;
+            color: var(--muted);
+        }
+        li.say::before {
+            content: "“";
+            color: var(--accent);
+        }
+        li.say {
+            font-style: italic;
+        }
+        .maybe {
+            color: var(--muted);
+        }
+        @media print {
+            :root { --bg: #fff; }
+            .page { padding: 0; max-width: none; }
+            body { font-size: 11pt; }
+            h2 { break-after: avoid; }
+            @page { size: A4; margin: 14mm; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <h1>Demo crib</h1>
+    <p class="sub">FOC London &middot; 2 Dec 2026 &middot; ♠</p>
+
+    <h2>Recap <span class="slide">slides 1–8</span></h2>
+    <ul>
+        <li>Me, then the past: whitter over Euclid</li>
+        <li>AutoCAD: too many tools &rarr; drawing board &rarr; the tools you actually use &rarr; set square</li>
+        <li>archi.medes.live original &rarr; pick out the tools</li>
+    </ul>
+
+    <h2>The real thing <span class="slide">slide 9 · apollonius.design</span></h2>
+    <ul>
+        <li>Two circles, attach lines, ink round it</li>
+        <li>A dimension or two</li>
+        <li>Hit Final, wiggle the circle sizes</li>
+        <li>MiniMap</li>
+        <li class="say">Well, it's just a spreadsheet</li>
+        <li>Apollonius's 10th problem: make one, show the row in the box, the 8 choices</li>
+        <li>Engine skeleton; attach tldraw images to it</li>
+        <li>Variable for the crank angle &rarr; slide it</li>
+        <li class="say">It could be an expression&hellip; it could be TIME</li>
+    </ul>
+
+    <h2>If it goes wrong <span class="slide">slide 10</span></h2>
+    <ul>
+        <li>PistonFilm.mp4</li>
+    </ul>
+
+    <h2>Old pictures <span class="slide">slide 11</span></h2>
+    <ul>
+        <li>Pilot boat</li>
+    </ul>
+
+    <h2>Time allowing <span class="slide">slides 12–15</span></h2>
+    <ul class="maybe">
+        <li>MCP: Claude drawing by rows</li>
+        <li>3D (apollonius.design/3d)</li>
+        <li>3D MCP</li>
+        <li>iPhone film</li>
+    </ul>
+
+    <h2>Thanks <span class="slide">slide 16</span></h2>
+    <ul>
+        <li>QR codes: tonycheal.com/apollonius &middot; apollonius.design</li>
+    </ul>
+</div>
+</body>
+</html>
