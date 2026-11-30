@@ -1,5 +1,6 @@
 // Shared slide viewer. A talk's index.html defines window.SLIDES = [...]
 // then loads this file, which mounts the Vue app into #app.
+// Optional window.CRIB = "crib.html" adds a speaker-notes button on touch devices.
 
 (function () {
     const slides = window.SLIDES;
@@ -32,6 +33,7 @@
                     <iframe :class="fitToScreen ? 'fit-to-screen' : 'original-size'" :src="images[currentImage].substring(1)" height="90%">Page not found</iframe>
                 </div>
             </div>
+            <a v-if="crib" class="crib-link" :href="crib">Crib</a>
         `,
         setup() {
             const images = slides;
@@ -62,6 +64,7 @@
                 setSearch();
             }
             return {
+                crib: window.CRIB,
                 images,
                 currentImage,
                 fitToScreen,

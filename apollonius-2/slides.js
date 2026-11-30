@@ -2,6 +2,8 @@
 // Live-demo steps are on the printable crib sheet: crib.html.
 // Placeholders iframe ../common/TODO.html?<label> (a ♠ plus the label).
 
+window.CRIB = "crib.html";
+
 window.SLIDES = [
     // --- Fast recap ------------------------------------------------------
     "@https://tonycheal.com/",

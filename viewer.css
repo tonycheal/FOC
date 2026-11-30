@@ -35,6 +35,27 @@ iframe.original-size {
     }
 }
 
+/* Speaker crib — only shown on touch devices. */
+.crib-link {
+    display: none;
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 3;
+    font: 40px Georgia, "Times New Roman", serif;
+    padding: 20px 32px;
+    background: #b85c2f;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 999px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+@media (pointer: coarse) {
+    .crib-link {
+        display: block;
+    }
+}
+
 .toolbar {
     display: flex;
     justify-content: space-between;
