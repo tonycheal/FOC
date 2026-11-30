@@ -9,7 +9,8 @@
 - [ ] MCP — Claude drawing via rows
 - [ ] 3D MCP
 - [ ] iPhone film
-- [ ] Spares: French curve, bendy arcs, Claude-not-code piston conversation, CAD-falls-apart tweet
+- [ ] Spares: French curve, bendy arcs, Claude-not-code piston conversation
+- [x] CAD-falls-apart tweet — `slides/CadFallsApartTweet.png` (István Csanády, Shapr3D)
 
 When one is ready, drop it in `apollonius-2/slides/` and replace its
 `@../common/TODO.html?…` line in `slides.js` with the real path.

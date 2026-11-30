@@ -12,13 +12,13 @@ window.SLIDES = [
     "@https://rarehistoricalphotos.com/life-before-autocad-1950-1980/",
     "../apollonius/slides/LDCAPI1.jpeg",               // the tools you actually use (LDCAPI2 in spares)
     "../apollonius/slides/AdjustableSetSquare.jpg",    // the real adjustable set square
-    "../apollonius/slides/ArchimedesLive.png",         // original Apollonius in archi.medes.live
-    "../apollonius/slides/ApoToolSprites.png",         // pick out the tools, talk over them
+    "@https://en.wikipedia.org/wiki/Problem_of_Apollonius#Ten_combinations_of_points,_circles,_and_lines", // simpler geometry — hence the name
+    "../apollonius/slides/ApoToolSprites.png",         // the tools
+    "../apollonius/slides/PilotBoat.png",              // the old screen, in archi.medes.live
 
     // --- The real thing (live demo — see crib.html) -----------------------
     "@https://apollonius.design/",
     "@https://tonycheal.com/shared/PistonFilm.mp4",    // backup if the live demo goes wrong
-    "../apollonius/slides/PilotBoat.png",              // old pictures
 
     // --- MCP, 3D, iPhone (time allowing) ---------------------------------
     "@../common/TODO.html?MCP — Claude drawing via rows",
@@ -31,7 +31,7 @@ window.SLIDES = [
 
     // --- Spares ----------------------------------------------------------
     "../apollonius/slides/MiniMap.png",
-    "@https://en.wikipedia.org/wiki/Problem_of_Apollonius#Ten_combinations_of_points,_circles,_and_lines",
+    "../apollonius/slides/ArchimedesLive.png",         // original in archi.medes.live, bare drawing
     "../apollonius/slides/LDCAPI2.jpeg",
     "../apollonius/slides/RealAdjustableSetSquare.jpeg",
     "../apollonius/slides/ApoManualCover.png",
@@ -40,5 +40,5 @@ window.SLIDES = [
     "../apollonius/slides/Piston.png",
     "@../common/TODO.html?Claude-not-code piston conversation",
     "../apollonius/slides/Euclid21990.jpg",
-    "@../common/TODO.html?CAD-falls-apart tweet",
+    "slides/CadFallsApartTweet.png",                   // István Csanády, Shapr3D — see crib
 ];
