@@ -8,7 +8,7 @@
 
 - [ ] MCP — Claude drawing via rows
 - [ ] 3D MCP
-- [ ] iPhone film
+- [x] iPhone film — `tonycheal.com/shared/Claude-IPhone-3D.mp4` (local copy: `~/Dev/tonycheal.com/shared/`)
 - [ ] Spares: French curve, bendy arcs, Claude-not-code piston conversation
 - [x] CAD-falls-apart tweet — `slides/CadFallsApartTweet.png` (István Csanády, Shapr3D)
 

@@ -24,7 +24,7 @@ window.SLIDES = [
     "@../common/TODO.html?MCP — Claude drawing via rows",
     "@https://apollonius.design/3d",
     "@../common/TODO.html?3D MCP",
-    "@../common/TODO.html?iPhone film",
+    "@https://tonycheal.com/shared/Claude-IPhone-3D.mp4", // iPhone film — the ending, whatever else crashes
 
     // --- Thanks ----------------------------------------------------------
     "@slides/final.html",
